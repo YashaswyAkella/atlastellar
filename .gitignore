@@ -1,0 +1,7 @@
+# raw downloads (rebuild with tools/fetch_raw.sh) and private reference material
+raw/
+reference/
+upload/
+.DS_Store
+__pycache__/
+.claude/

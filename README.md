@@ -9,7 +9,7 @@ check: https://yashaswyakella.github.io/atlastellar
 Atlastellar is a small, dependency-free web app. It runs entirely in your browser: photos are never
 uploaded and nothing is stored on a server.
 
-## What it does
+## What can you learn
 
 - **An interactive sky.** NASA's Deep Star Maps Milky Way, 41,000 stars to magnitude 8, constellation
   figures and 2,500 deep-sky objects. Drag to look around, scroll or pinch to zoom.

@@ -1,10 +1,12 @@
 # Atlastellar
 
 
-**Your night sky, mapped.** Put your astrophotos where they belong on the Milky Way, tick off what you
+**Your night sky, mapped.** 
+
+Put your astrophotos where they belong on the Milky Way, tick off what you
 have shot, and see how much of the sky you have captured.
 
-check: https://yashaswyakella.github.io/atlastellar
+check here: https://yashaswyakella.github.io/atlastellar
 
 Atlastellar is a small, dependency-free web app. It runs entirely in your browser: photos are never
 uploaded and nothing is stored on a server.
